@@ -1,0 +1,1 @@
+pip install --upgrade requests pandas openpyxl tqdm pydantic colorama httpx
